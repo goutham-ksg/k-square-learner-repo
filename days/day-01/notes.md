@@ -38,5 +38,8 @@ flow ran locally without gcloud):
 - Non-root user appuser (uid 10001), HEALTHCHECK calls /health via Python stdlib
 - No secrets baked in: DATABASE_URL is provided via env at runtime
 
-## Kubernetes steps 3-5
-Not done today — planned for the next session.
+## Kubernetes steps 3–5
+
+Done on AWS (EKS `vilas-cluster`, Mumbai) — the Kubernetes write-up, including the
+pod-deletion answers this task's notes are graded on, is in
+[days/day-02/notes.md](../day-02/notes.md).
